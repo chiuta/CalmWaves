@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Nepublicat — 2026-11-29
+
+- Siguranță auditivă: volumul implicit este acum 50 % (era 70 %); nicio redare nu pornește singură la încărcare (verificat prin test: niciun AudioContext creat la deschidere); cursorul de volum se poate folosi de la tastatură. Test nou `tests/volum-implicit.test.mjs`. Sumele de control din `app.json` și din pagină au fost recalculate cu `fff-kit build.mjs apply`. Cronometrul de oprire, linkul `#mix=` și comenzile de la tastatură existau deja și nu au fost modificate.
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
