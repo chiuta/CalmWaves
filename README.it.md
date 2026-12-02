@@ -74,7 +74,7 @@ Scarica `index.html` e aprilo in un browser; non serve Internet. Alcune funzioni
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Audit
 
@@ -86,7 +86,7 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf.
 
 ## Riepilogo
 
-Calm Waves è un'app di musica ambient generativa in un unico file (Web Audio API) con controlli di intenzione, tavolozza, densità, durata, texture e ritmo, toni binaurali, voci a formanti sintetizzate, codici di variante condivisibili, cinque visualizzazioni ed esportazione in WAV/AIFF/formato compresso. 8 lingue dell'interfaccia. Solo i preset personalizzati sono salvati in localStorage; nessuna richiesta di rete oltre ai link in uscita facoltativi. Licenza MIT.
+Calm Waves è un'app di musica ambient generativa in un unico file (Web Audio API) con controlli di intenzione, tavolozza, densità, durata, texture e ritmo, toni binaurali, voci a formanti sintetizzate, codici di variante condivisibili, cinque visualizzazioni ed esportazione in WAV/AIFF/formato compresso. 8 lingue dell'interfaccia. Solo i preset personalizzati sono salvati in localStorage; nessuna richiesta di rete oltre ai link in uscita facoltativi. Licenza Apache-2.0.
 
 ## Vedi anche: app affini (non unite)
 
