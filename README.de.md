@@ -59,7 +59,7 @@ Calm Waves ist eine Single-File-Anwendung (`index.html`), die im Browser algorit
 
 - **Lokaler Speicher:** nur die eigenen Voreinstellungen, in `localStorage` (Schlüssel `calmWavesCustomPresets`). Im Code habe ich keine weiteren persistenten Schlüssel gefunden.
 - **Netzwerk:** Der Code macht keine `fetch`-/XHR-Aufrufe und lädt keine externen Skripte, Schriften oder Ressourcen; Audio und Grafik werden lokal erzeugt. Die einzigen externen Adressen sind Navigationslinks, die per Klick geöffnet werden: trade-free.org, Buy Me a Coffee (die Schaltfläche ♥).
-- Die Fußzeile der App erklärt: MIT, trade-free, 100 % offline, keine Telemetrie.
+- Die Fußzeile der App erklärt: Apache-2.0, trade-free, 100 % offline, keine Telemetrie.
 
 ## Einschränkungen und Haftungsausschluss
 
@@ -85,7 +85,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf.
 
 ## Zusammenfassung
 
-Calm Waves ist eine generative Ambient-Musik-App in einer einzigen Datei (Web Audio API) mit Reglern für Absicht, Palette, Dichte, Dauer, Textur und Tempo, binauralen Tönen, synthetisierten Formantstimmen, teilbaren Variantencodes, fünf Visualisierungen und Export als WAV/AIFF/komprimiert. 8 Oberflächensprachen. Nur eigene Voreinstellungen werden in localStorage gespeichert; keine Netzwerkanfragen außer optionalen ausgehenden Links. MIT-Lizenz.
+Calm Waves ist eine generative Ambient-Musik-App in einer einzigen Datei (Web Audio API) mit Reglern für Absicht, Palette, Dichte, Dauer, Textur und Tempo, binauralen Tönen, synthetisierten Formantstimmen, teilbaren Variantencodes, fünf Visualisierungen und Export als WAV/AIFF/komprimiert. 8 Oberflächensprachen. Nur eigene Voreinstellungen werden in localStorage gespeichert; keine Netzwerkanfragen außer optionalen ausgehenden Links. Apache-2.0-Lizenz.
 
 ## Siehe auch: verwandte Apps (nicht zusammengeführt)
 

@@ -59,7 +59,7 @@ Calm Waves es una aplicación de un único archivo (`index.html`) que genera alg
 
 - **Almacenamiento local:** solo los preajustes personalizados, en `localStorage` (clave `calmWavesCustomPresets`). No he encontrado otras claves persistentes en el código.
 - **Red:** el código no realiza llamadas `fetch`/XHR y no carga scripts, fuentes ni recursos externos; el audio y los gráficos se generan localmente. Las únicas direcciones externas son enlaces de navegación que se abren al hacer clic: trade-free.org, Buy Me a Coffee (el botón ♥).
-- El pie de la aplicación declara: MIT, trade-free, 100 % sin conexión, sin telemetría.
+- El pie de la aplicación declara: Apache-2.0, trade-free, 100 % sin conexión, sin telemetría.
 
 ## Limitaciones y descargo de responsabilidad
 

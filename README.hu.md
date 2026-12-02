@@ -59,7 +59,7 @@ A Calm Waves egy egyfájlos alkalmazás (`index.html`), amely a böngészőben a
 
 - **Helyi tárolás:** csak az egyéni előbeállítások, a `localStorage`-ban (`calmWavesCustomPresets` kulcs). A kódban más tartós kulcsot nem találtam.
 - **Hálózat:** a kód nem hajt végre `fetch`/XHR hívásokat, és nem tölt be külső szkripteket, betűtípusokat vagy erőforrásokat; a hang és a grafika helyben készül. Az egyetlen külső címek kattintásra megnyíló navigációs hivatkozások: trade-free.org, Buy Me a Coffee (a ♥ gomb).
-- Az alkalmazás lábléce kijelenti: MIT, trade-free, 100%-ban offline, telemetria nélkül.
+- Az alkalmazás lábléce kijelenti: Apache-2.0, trade-free, 100%-ban offline, telemetria nélkül.
 
 ## Korlátok és jogi nyilatkozat
 
@@ -84,7 +84,7 @@ Audit: 2026-10-10 — a „hálózat nélkül / telemetria nélkül” állítá
 Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf.
 
 ## Összefoglaló
-A Calm Waves egyfájlos generatív ambient zenei alkalmazás (Web Audio API) szándék, paletta, sűrűség, időtartam, textúra és tempó vezérlőkkel, binaurális hangokkal, szintetizált formáns hangokkal, megosztható variáns-kódokkal, öt vizualizációval, valamint WAV/AIFF/tömörített exporttal. 8 felületi nyelv. Csak az egyéni előbeállítások kerülnek a localStorage-ba; nincsenek hálózati kérések az opcionális kimenő hivatkozásokon kívül. MIT licenc.
+A Calm Waves egyfájlos generatív ambient zenei alkalmazás (Web Audio API) szándék, paletta, sűrűség, időtartam, textúra és tempó vezérlőkkel, binaurális hangokkal, szintetizált formáns hangokkal, megosztható variáns-kódokkal, öt vizualizációval, valamint WAV/AIFF/tömörített exporttal. 8 felületi nyelv. Csak az egyéni előbeállítások kerülnek a localStorage-ba; nincsenek hálózati kérések az opcionális kimenő hivatkozásokon kívül. Apache-2.0 licenc.
 
 ## Lásd még: rokon alkalmazások (nem vontuk össze)
 

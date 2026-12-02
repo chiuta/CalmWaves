@@ -66,7 +66,7 @@ Calm Waves este o aplicație single-file (`index.html`) care generează algoritm
 
 - **Stocare locală:** doar presetările personalizate, în `localStorage` (cheia `calmWavesCustomPresets`). Nu am găsit în cod alte chei persistente.
 - **Rețea:** codul nu face apeluri `fetch`/XHR și nu încarcă scripturi, fonturi sau resurse externe; audio și grafica sunt generate local. Singurele adrese externe sunt linkuri de navigare deschise la click: trade-free.org, Buy Me a Coffee (butonul ♥).
-- Subsolul aplicației declară: MIT, trade-free, 100% offline, fără telemetrie.
+- Subsolul aplicației declară: Apache-2.0, trade-free, 100% offline, fără telemetrie.
 
 ## Limitări și disclaimer
 

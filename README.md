@@ -59,7 +59,7 @@ Calm Waves is a single-file application (`index.html`) that algorithmically gene
 
 - **Local storage:** only custom presets, in `localStorage` (key `calmWavesCustomPresets`). I found no other persistent keys in the code.
 - **Network:** the code makes no `fetch`/XHR calls and loads no external scripts, fonts or resources; audio and graphics are generated locally. The only external addresses are navigation links opened on click: trade-free.org, Buy Me a Coffee (the ♥ button).
-- The app footer declares: MIT, trade-free, 100% offline, no telemetry.
+- The app footer declares: Apache-2.0, trade-free, 100% offline, no telemetry.
 
 ## Limitations and disclaimer
 
@@ -85,7 +85,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf.
 
 ## English summary
 
-Calm Waves is a single-file generative ambient music app (Web Audio API) with intent, palette, density, duration, texture and pace controls, binaural tones, synthesized formant voices, shareable variant codes, five visualizations and WAV/AIFF/compressed export. 8 UI languages. Only custom presets are stored in localStorage; no network requests apart from optional outbound links. MIT license.
+Calm Waves is a single-file generative ambient music app (Web Audio API) with intent, palette, density, duration, texture and pace controls, binaural tones, synthesized formant voices, shareable variant codes, five visualizations and WAV/AIFF/compressed export. 8 UI languages. Only custom presets are stored in localStorage; no network requests apart from optional outbound links. Apache-2.0 license.
 
 ## See also: related apps (not merged)
 

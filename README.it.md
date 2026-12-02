@@ -60,7 +60,7 @@ Calm Waves è un'applicazione in un unico file (`index.html`) che genera algorit
 
 - **Archiviazione locale:** solo i preset personalizzati, in `localStorage` (chiave `calmWavesCustomPresets`). Nel codice non ho trovato altre chiavi persistenti.
 - **Rete:** il codice non effettua chiamate `fetch`/XHR e non carica script, font o risorse esterne; audio e grafica sono generati localmente. Gli unici indirizzi esterni sono link di navigazione aperti al clic: trade-free.org, Buy Me a Coffee (il pulsante ♥).
-- Il piè di pagina dell'app dichiara: MIT, trade-free, 100% offline, senza telemetria.
+- Il piè di pagina dell'app dichiara: Apache-2.0, trade-free, 100% offline, senza telemetria.
 
 ## Limiti e avvertenza
 
