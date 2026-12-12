@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calmwaves.chiuta.ro/sitemap.xml
