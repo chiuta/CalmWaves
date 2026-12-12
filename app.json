@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "calmwaves",
   "name": "Calm Waves — a personalizable generative ambient composition",
-  "version": "2.2.4",
-  "updated": "2026-11-30",
+  "version": "2.2.5",
+  "updated": "2026-12-13",
   "description": "A personalizable generative ambient composition for relaxation, sleep, focus and meditation. A single HTML file that works offline.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "calmwaves_amb_fade",
     "calmwaves_sleep_session"
   ],
-  "sizeBytes": 950755,
-  "sha256": "4bf0305bc3f134684b7e2b8f68b8f19ef47d7a2c90d4435f1912e1b16a3f14c7",
+  "sizeBytes": 952380,
+  "sha256": "d2cb5f7a1703a8ba5c064c5530dc81e2fa4934e0c56c28a12945f387ba5b3e71",
   "csp": {
     "present": true,
     "directives": {
