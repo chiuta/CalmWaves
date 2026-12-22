@@ -19,13 +19,13 @@
     "calmwaves_amb_fade",
     "calmwaves_sleep_session"
   ],
-  "sizeBytes": 983636,
-  "sha256": "7f010a9f747eb22b64a07cf5297723a16cc6217ab7c1164f63cc18496d44e3ff",
+  "sizeBytes": 986074,
+  "sha256": "1df94ea2428bd8448baa2742b1d2e810f2f5d9f78fb4b855e7c39f6924b96dfc",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "'self' data: blob:",
