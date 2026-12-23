@@ -19,8 +19,8 @@
     "calmwaves_amb_fade",
     "calmwaves_sleep_session"
   ],
-  "sizeBytes": 987410,
-  "sha256": "51c80cae166b821f62dfe29e1678ca78226b27a3ffbabc7b9989448a4efbe834",
+  "sizeBytes": 987403,
+  "sha256": "4898b8ac26317addd3ddc091cd7e93bbd63656a6a5836287dfa3f92946520b74",
   "csp": {
     "present": true,
     "directives": {
